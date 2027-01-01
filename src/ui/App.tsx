@@ -17,7 +17,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>StendaHFish</h1>
+          <h1>StendaHfish</h1>
           <p>Board: { BOARD_SIZE } x { BOARD_SIZE }</p>
           <p>
             Edit <code>src/App.tsx</code> and save to test <code>HMR</code>

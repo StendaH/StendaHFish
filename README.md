@@ -1,4 +1,4 @@
-# StendaHFish
+# StendaHfish
 A chess engine written from scratch in TypeScript, with a live eval bar and best lines in React.
 
 ## Run it locally
