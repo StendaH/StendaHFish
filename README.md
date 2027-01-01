@@ -6,8 +6,8 @@ A chess engine written from scratch in TypeScript, with a live eval bar and best
 You need Node 22.18 or newer.
 
 ```
-git clone https://github.com/StendaH/StendaHFish.git
-cd StendaHFish
+git clone https://github.com/StendaH/StendaHfish.git
+cd StendaHfish
 npm install
 npm run dev
 ```
